@@ -46,6 +46,21 @@
       "reviewers": []
     },
     {
+      "kernel": "Garnet",
+      "version": "0.3.0",
+      "license": "Apache-2.0",
+      "source": "https://github.com/bherbruck/garnet",
+      "maintained_by_suite": false,
+      "adapter": {
+        "repo": "https://github.com/bherbruck/garnet",
+        "commit": "4a28d523ad9b32fcde9552d6af6f8e925ee1b776",
+        "license": "Apache-2.0",
+        "build": ["bash tools/build-linux.sh"],
+        "run": "{dir}/bin/garnet-linux-x86_64 --conformance"
+      },
+      "reviewers": []
+    },
+    {
       "kernel": "next.BREP",
       "version": "0.40.0",
       "license": "LicenseRef-Autodrop3d",

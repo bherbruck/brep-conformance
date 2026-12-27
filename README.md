@@ -18,10 +18,12 @@ per contract clause. It is not run on every pull request: it runs in release, by
   ([`generate.rs`](suite/src/generate.rs)), the checks and runner ([`run.rs`](suite/src/run.rs)),
   the summaries ([`report.rs`](suite/src/report.rs)), and the one command that runs them on any
   adapter. Neither crate depends on a kernel.
-- The suite's adapters each have their own repository, and [`kernels.json`](kernels.json), the
+- The suite's adapters are built from source, and [`kernels.json`](kernels.json), the
   registry, pins each to a reviewed commit and one release of its kernel:
-  [OpenCascade](https://github.com/springcraft-ai/brep-conformance-occt), in C++, and the Rust
-  kernels [anvil-brep](https://github.com/gntech/brep-conformance-anvilcad),
+  [OpenCascade](https://github.com/springcraft-ai/brep-conformance-occt), in C++,
+  [Garnet](https://github.com/bherbruck/garnet/blob/4a28d523ad9b32fcde9552d6af6f8e925ee1b776/docs/adapter.md)
+  in Blood, and the Rust kernels
+  [anvil-brep](https://github.com/gntech/brep-conformance-anvilcad),
   [arris](https://github.com/springcraft-ai/brep-conformance-arris),
   [cad-kernel](https://github.com/springcraft-ai/brep-conformance-cad-kernel),
   [next.BREP](https://github.com/springcraft-ai/brep-conformance-next-brep),
